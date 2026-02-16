@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dishSaga</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="max-xl:px-2 container flex items-center justify-between mx-auto pt-5 lg:pt-[47px]">
+            <img src="Group 19.png" class=" max-lg:max-w-[120px]" alt="">
+            <ul class=" hidden xl:flex gap-x-10">
+                <li>Home</li>
+                <li>Healthy Recipes</li>
+                <li>Special Occasions</li>
+                <li>Meals</li>
+                <li>
+                    <p class="flex items-center gap-x-[5px]">Other Pages <i class="fa-solid fa-chevron-down"></i> </p>
+                </li>
+            </ul>
+
+
+            <div class="flex  max-lg:ml-4">
+                <button class="flex items-center gap-x-[5px] max-lg:hidden  ">
+                    <i class="fa-solid fa-globe text-[20px]"></i>
+                    <p class="text-lg">AR</p>
+                </button>
+                <input type="text" placeholder="Search..."
+                    class="max-lg:hidden ml-[15px] flex items-start w-30 lg:min-w-[180px] py-2 pl-5 rounded-[100px] bg-[#F7F7F7] border border-[#F7F7F7] text-[#8C8C8C] outline-0">
+                <button class="max-lg:hidden flex rounded-full min-w-[47px] p-3  bg-[#F7F7F7] border border-[#F7F7F7]">
+                    <img src="Vector.png" alt="">
+                </button>
+                <button
+                    class="max-lg:hidden ml-[15px] flex rounded-full  p-2.5 border min-w-[47px] bg-[#FF7A26] border-[#FF7A26]">
+                    <img src="Vector (1).png" alt="">
+                </button>
+                <button
+                    class="max-lg:hidden ml-[15px] flex rounded-full  p-3 border min-w-[47px] bg-[#18294C] border-[#18294C]">
+                    <img src="Vector (2).png" alt="">
+                </button>
+            </div>
+
+            <button onclick="openNav()" class="lg:hidden">
+                <i class="fa-solid fa-bars cursor-pointer" ></i>
+            </button>
+            <div class="openNav top-0  absolute -left-full h-screen w-[250px] text-white bg-black pt-[50px] pl-[30px]" id="divId">
+                <ul class="p-5 text-xl" >
+                    <li><button onclick="closeNav()" class=" absolute right-[25px] top-0 pt-5 text-3xl closebtn text-white">&times;</button></li>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Healthy Recipes</a></li>
+                    <li><a href="">Special Occasions</a></li>
+                    <li><a href="">Meals</a></li>
+                    <li><a href="">Other Pages</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <!-- Main -->
+    <section class="heroSection pt-5 lg:pt-[45px] pb-8 lg:pb-[150px]">
+        <div class="max-xl:px-2 container mx-auto ">
+            <img src="image 3.png" class="lg:mx-auto block xl:mx-60 mb-5 xl:mb-[30px]" alt="">
+            <div class="delecacies max-lg:rounded-[20px] p-2 lg:py-6 lg:pl-14 lg:pr-[140px] bg-[url(bg.png)] bg-cover ">
+                <div class="grid grid-cols-2 ">
+                    <div class="col-span-2 lg:col-span-1  lg:pt-10">
+                        <h2 class="text-[#EBDDBA] font-bold text-2xl md:text-4xl lg:text-[80px]">Adventure <br> of
+                            <span class="text-[#FF7A26]"> Delicacies</span>
+                        </h2>
+                        <p class="pt-2 pb-5 lg:pb-[152px] text-[#EBDDBA] lg:text-xl/[32px]">Unlock a world of variety
+                            culinary
+                            recipes and unleash <br class="max-lg:hidden">
+                            your inner chef the easy way with Dishsaga.</p>
+                        <button
+                            class="cursor-pointer flex gap-x-2 items-center max-lg:py-2 max-lg:px-3 px-4 py-3 bg-[#FF7A26] rounded-[100px]" id="openModal" onclick="openModal()" >
+                            <p class="text-[#FFFEFD]">Explore Recipes</p>
+                            <img src="Vector (3).png" class="p-1.5 bg-[#FFFEFD] rounded-full border-[#FFFEFD]" alt="">
+                        </button>
+                    </div>
+                    <div class="col-span-2  flex  items-center lg:col-span-1 max-lg:pt-6 lg:ml-auto">
+                        <img src="Group 7.png" class="" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="recipies  lg:pb-[12.5]">
+        <div class="max-xl: p-2 container mx-auto">
+            <div class="flex justify-between mb-5 lg:mb-15">
+                <h2 class="font-bold text-2xl lg:text-5xl text-[#18294C]">Features <span
+                        class="text-[#FF7A26]">Recipies</span>
+                </h2>
+                <button class="flex text-[#FFFEFD]  rounded-[100px] max-lg:p-2 px-6 py-2 items-center bg-[#18294C]">
+                    <p class="lg:text-xl">View all</p>
+                    <i class="fa-solid fa-chevron-right "></i>
+                </button>
+            </div>
+            <div class="grid grid-cols-3 gap-x-[60px] mb-5 lg:mb-15">
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <img src="img2.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class=" mb-2 lg:mb-5 lg:text-xl font-bold">Mediterranean Stuffed Zucchini</p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-span-3 md:col-span-1 bg-white rounded-t-2xl overflow-hidden">
+                    <img src="img2.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class=" mb-2 lg:mb-5 lg:text-xl font-bold">Mediterranean Stuffed Zucchini</p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <div class="relative ">
+                        <img src="img2.png" class=" mb-2.5 w-full" alt="">
+                        <div
+                            class="absolute flex flex-col justify-center items-center backdrop-blur-md  w-full h-full top-0 ">
+                            <button class=" p-2 lg:p-[18px] bg-[#FF7A26] rounded-full mb-2 lg:mb-[15px]">
+                                <img src="open-lock 2.png" class="max-lg:max-w-10 max-lg:max-h-10" alt="">
+                            </button>
+                            <p class="text-[#FFFFFF] font-semibold md:text-center  lg:text-xl  ">Unlock This Recipe via
+                                Patreon
+                            </p>
+                        </div>
+                    </div>
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class=" mb-2 lg:mb-5 lg:text-xl font-bold">Mediterranean Stuffed Zucchini</p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-3 mb-5 lg:mb-[50px] gap-x-[60px]">
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden">
+                    <div class="relative">
+                        <img src="img2.png" class="mb-2.5 w-full" alt="">
+                        <div
+                            class="absolute flex flex-col justify-center items-center backdrop-blur-md  w-full h-full top-0 ">
+                            <button class="p-2 lg:p-[18px] bg-[#FF7A26] rounded-full mb-2 lg:mb-[15px]">
+                                <img src="open-lock 2.png" class="max-lg:max-w-10 max-lg:max-h-10" alt="">
+                            </button>
+                            <p class="text-[#FFFFFF] font-semibold md:text-center lg:text-xl  ">Unlock This Recipe via
+                                Patreon
+                            </p>
+                        </div>
+                    </div>
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class=" mb-2 lg:mb-5 lg:text-xl font-bold">Mediterranean Stuffed Zucchini</p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <img src="img2.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class=" mb-2 lg:mb-5 lg:text-xl font-bold">Mediterranean Stuffed Zucchini</p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <img src="img2.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class=" mb-2 lg:mb-5 lg:text-xl font-bold">Mediterranean Stuffed Zucchini</p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img src=" image 3.png" class="mx-auto mb-5 lg:mb-[50px]" alt="">
+        </div>
+    </section>
+    <section class="max-xl:p-2 grilledChicken mb-8 lg:mb-[150px]">
+        <div
+            class="max-lg:p-2  container lg:py-[60px] lg:px-10 bg-[url(img4.jpg)] bg-cover mx-auto rounded-[20px] overflow-hidden ">
+            <div class="lg:ml-auto max-w-[50%]">
+                <div class=" flex gap-x-4 lg:justify-end items-center mb-5 md:mb-10 lg:mb-[78px]">
+                    <button class="max-lg:p-2.5 px-5 py-[19px] rounded-full bg-[#EBDDBA]">
+                        <img src="Vector (4).png" alt="">
+                    </button>
+                    <button class="max-lg:p-2.5 px-5 py-[18px] rounded-full bg-[#FF7A26]">
+                        <img src="Vector (5).png" class="min-w-5 min-h-5" alt="">
+                    </button>
+                </div>
+
+                <div class="xl:pl-28">
+                    <h2 class="font-bold text-2xl lg:text-[80px] lg:leading-[88px] text-[#FFFFFF] ">Mediterranea <br
+                            class="max-lg:hidden">
+                        <span class="text-[#FF7A26]"> Grilled </span> Chicken
+                    </h2>
+                    <P
+                        class="md:text-xl max-md:mt-5 md:mt-10 lg:mt-[3] mb-5 md:mb-10  max-lg:font-bold lg:mb-[120px] lg:leading-8 text-white">
+                        Indulge in the flavors of the
+                        Mediterranean with our succulent Grilled Chicken. Marinated in a
+                        blend of aromatic herbs, this dish is served with creamy tzatziki sauce for an exquisite
+                        experience.</P>
+                    <div class="flex max-lg:flex-col gap-x-3 lg:gap-x-10">
+                        <div class="flex items-center text-white gap-x-[13px]">
+                            <img src="Layer 2.png" alt="">
+                            45 minutes
+                        </div>
+                        <div class="max-lg: pt-3 flex items-center text-white gap-x-[13px]">
+                            <img src="Chef Icon.png" alt="">
+                            Emily Parker
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+
+
+        </div>
+    </section>
+    <section class="categories pb-3 lg:pb-[50px]">
+        <div class="max-xl:p-2 container mx-auto mb-5 lg:mb-[60px]">
+            <div class="text-[#18294C] flex items-center justify-between mb-5 lg:mb-[60px]">
+                <p class="font-bold text-2xl lg:text-[48px]">Categories</p>
+                <button class="flex text-[#FFFEFD]  rounded-[100px] px-3 lg:px-6 py-2 items-center bg-[#18294C]">
+                    <p class="lg:text-xl">View all</p>
+                    <i class="fa-solid fa-chevron-right "></i>
+                </button>
+            </div>
+            <div class="grid grid-cols-6 gap-x-9 lg:mb-[50px]">
+                <div class="col-span-6 sm:col-span-3 md:col-span-2 lg:col-span-1">
+                    <div class="rounded-[10px] overflow-hidden mb-5" 10px="">
+                        <img src="img5.png" class=" object-cover" alt="">
+                    </div>
+                    <p class="text-2xl font-medium  text-[#18294C] "> Chicken </p>
+                </div>
+                <div class="col-span-6 sm:col-span-3 md:col-span-2 lg:col-span-1">
+                    <div class="rounded-[10px] overflow-hidden mb-5" 10px="">
+                        <img src="img5.png" class=" object-cover" alt="">
+                    </div>
+                    <p class="text-2xl font-medium  text-[#18294C] "> Smoothies </p>
+                </div>
+                <div class="col-span-6 sm:col-span-3 md:col-span-2 lg:col-span-1">
+                    <div class="rounded-[10px] overflow-hidden mb-5" 10px="">
+                        <img src="img5.png" class=" object-cover" alt="">
+                    </div>
+                    <p class="text-2xl font-medium  text-[#18294C] "> Lasagna </p>
+                </div>
+                <div class="col-span-6 sm:col-span-3 md:col-span-2 lg:col-span-1">
+                    <div class="rounded-[10px] overflow-hidden mb-5" 10px="">
+                        <img src="img5.png" class=" object-cover" alt="">
+                    </div>
+                    <p class="text-2xl font-medium  text-[#18294C] "> Pancakes </p>
+                </div>
+                <div class="col-span-6 sm:col-span-3 md:col-span-2 lg:col-span-1">
+                    <div class="rounded-[10px] overflow-hidden mb-5" 10px="">
+                        <img src="img5.png" class=" object-cover" alt="">
+                    </div>
+                    <p class="text-2xl font-medium  text-[#18294C] "> Meatloaf </p>
+                </div>
+                <div class="col-span-6 sm:col-span-3 md:col-span-2 lg:col-span-1">
+                    <div class="rounded-[10px] overflow-hidden mb-5" 10px="">
+                        <img src="img5.png" class=" object-cover" alt="">
+                    </div>
+                    <p class="text-2xl font-medium  text-[#18294C] "> Cookies </p>
+                </div>
+            </div>
+            <img src=" image 3.png" class="max-lg:pt-5 mx-auto" alt="">
+        </div>
+
+    </section>
+    <section class="cooking mb-8 lg:mb-[154px]">
+        <div class="max-xl:p-2 container mx-auto">
+            <div class="flex justify-between mb-5 lg:mb-15">
+                <h2 class="font-bold text-2xl lg:text-5xl text-[#18294C]">Cooking <span class="text-[#FF7A26]">
+                        Articles</span> and
+                    <span class="text-[#FF7A26]"> Guides </span>
+                </h2>
+                <button class="flex text-[#FFFEFD]  rounded-[100px] px-3 lg:px-6 py-2 items-center bg-[#18294C]">
+                    <p class="lg:text-xl">See All Articles</p>
+                </button>
+            </div>
+            <div class="grid grid-cols-12">
+                <div class="col-span-12 xl:col-span-8 bg-[#FFFEFD] lg:p-8">
+                    <div class="rounded-[20px] overflow-hidden ">
+                        <img src="img11.png" class="object-cover w-full  max-h-[330px]" alt="">
+                    </div>
+                    <p class="font-bold lg:text-2xl md:text-4xl mt-6 mb-4 text-[#18294C]">17 Best Grilling Recipes for
+                        Beginner Cooks
+                    </p>
+                    <div class="flex gap-x-3">
+                        <img src="Photo.png" alt="">
+                        <div>
+                            <p class="font-bold text-[#333333]">Joanne Roosevelt</p>
+                            17 July 2024
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-span-12 xl:col-span-4 bg-[#FFFEFD] py-6 lg:pl-6 lg:pr-3">
+                    <div class="max-xl:grid grid-cols-12 gap-x-5">
+                        <div class="col-span-12 md:col-span-6 xl:col-span-12">
+                            <div class="flex  max-lg:flex-col gap-x-6 mb-[25px]">
+                                <img src="img12.jpg"
+                                    class="md:min-w-[180px] md:max-h-[204px] min-w-[320px] max-h-[228px]  img12.jpg rounded-[20px] object-cover"
+                                    alt="">
+                                <div>
+                                    <p class="text-[#FF7A26] font-bold md:leading-6">STORY</p>
+                                    <h2 class="text-[#18294C] font-bold md:text-xl mt-2 mb-3 md:mb-[34px]">Global
+                                        Culinary Adventures From
+                                        <only:md><br></only:md> Around the World
+                                    </h2>
+                                    <p class="text-[#333333] font-bold md:text-2xl ">Michael Richard</p>
+                                    <p class="text-[#333333] md:leading-6">09 May 2023</p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-span-12 md:col-span-6 xl:col-span-12">
+                            <div class="flex max-lg:flex-col gap-x-6">
+                                <img src="img13.jpg"
+                                    class="md:min-w-[180px] md:max-h-[204px] min-w-[320px] max-h-[228px] img12.jpg rounded-[20px] object-cover"
+                                    alt="">
+                                <div>
+                                    <p class="text-[#FF7A26] font-bold md:leading-6">TIPS</p>
+                                    <h2 class="text-[#18294C] font-bold md:text-xl mt-2 mb-3 md:mb-[34px]">How to Choose
+                                        The Best Spices for
+                                        <only:md><br></only:md> Your Cooking
+                                    </h2>
+                                    <p class="text-[#333333] font-bold md:text-2xl ">Laura Syahnaz</p>
+                                    <p class="text-[#333333] md:leading-6">021 February 2023</p>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <section class="Experts max-xl:p-2 mb-5 lg:mb-[50px]">
+        <div class="container mx-auto lg:py-[94px] lg:pl-[50px] max-lg:p-2  bg-[url(img14.png)] bg-cover mb-5 lg:mb-12">
+            <div class="relative">
+                <h2 class="text-[#EBDDBA] font-bold lg:text-2xl lg:text-[80px] lg:leading-[88px] mb-5 lg:mb-[114px]">
+                    Experts In <br class="max-lg:hidden">
+                    <span class="text-[#FF7A26]">Cooking!</span>
+                </h2>
+                <div
+                    class="max-lg:w-[300px] lg:absolute bg-[#75E3DB] rounded-[20px] border border-[#FFFEFD] p-4 max-w-[313px] min-h-[152px] lg:left-[362px] lg:top-[102px]">
+                    <p class="font-medium leading-6 text-[#18294C] ">We care about what we eat. We know you do too.
+                        Through flavor-packed recipes and science-backed journalism, we inform, empower and inspire
+                        readers to live their best lives.</p>
+
+                </div>
+                <button
+                    class="max-lg:mt-5 text-sm flex items-center gap-x-2 lg:py-3 lg:px-3 p-1.5 bg-[#FF7A26] rounded-[100px]">
+                    Explore Recipes
+                    <img src="Group 20.png" alt="">
+                </button>
+
+            </div>
+
+        </div>
+        <img src=" image 3.png" class="mx-auto" alt="">
+    </section>
+    <section class="trendingRecipies pb-[12.5]">
+        <div class="max-xl:p-2 container mx-auto">
+            <div class="flex justify-between mb-5 lg:mb-15">
+                <h2 class="font-bold lg:text-5xl text-[#18294C]">Trending <span class="text-[#FF7A26]">Recipies</span>
+                </h2>
+                <button class="flex text-[#FFFEFD]  rounded-[100px] p-2 lg:px-6 py-2 items-center bg-[#18294C]">
+                    <p class="text-sm lg:text-xl">View all</p>
+                    <i class="fa-solid fa-chevron-right "></i>
+                </button>
+            </div>
+            <div class="grid grid-cols-3 gap-x-[60px] mb-3 lg:mb-15">
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <img src="img15.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class="mb-2 lg:mb-5 lg:text-xl font-bold">Chef John's Italian Marinated Grilled </p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <div class="relative ">
+                        <img src="img15.png" class=" mb-2.5 w-full" alt="">
+                        <div
+                            class="absolute flex flex-col justify-center items-center backdrop-blur-md  w-full h-full top-0 ">
+                            <button class="p-2 lg:p-[18px] bg-[#FF7A26] rounded-full mb-2 lg:mb-[15px]">
+                                <img src="open-lock 2.png" class="max-lg:max-h-10 max-lg:max-w-10" alt="">
+                            </button>
+                            <p class="text-[#FFFFFF] font-semibold text-center lg:text-xl  ">Unlock This Recipe via
+                                Patreon
+                            </p>
+                        </div>
+                    </div>
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class="mb-2 lg:mb-5 lg:text-xl font-bold">Chef John's Italian Marinated Grilled </p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-3 md:col-span-1 bg-white rounded-t-2xl overflow-hidden">
+                    <img src="img15.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class="mb-2 lg:mb-5 lg:text-xl font-bold">Chef John's Italian Marinated Grilled </p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="grid grid-cols-3 mb-5 lg:mb-[50px] gap-x-[60px]">
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <img src="img15.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class="mb-2 lg:mb-5 lg:text-xl font-bold">Chef John's Italian Marinated Grilled </p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden ">
+                    <img src="img15.png" class="mb-2.5 w-full" alt="">
+                    <div class="lg:px-[26px] pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class="mb-2 lg:mb-5 lg:text-xl font-bold">Chef John's Italian Marinated Grilled </p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-3 md:col-span-1 rounded-t-2xl overflow-hidden">
+                    <div class="relative">
+                        <img src="img15.png" class="mb-2.5 w-full" alt="">
+                        <div
+                            class="absolute flex flex-col justify-center items center backdrop-blur-md  w-full h-full top-0 ">
+                            <button class="lg:p-[18px] p-2 block mx-auto bg-[#FF7A26] rounded-full mb-2 lg:mb-[15px]">
+                                <img src="open-lock 2.png" class="max-lg:max-h-10 max-lg:max-w-10" alt="">
+                            </button>
+                            <p class="text-[#FFFFFF] font-semibold text-center lg:text-xl  ">Unlock This Recipe via
+                                Patreon
+                            </p>
+                        </div>
+                    </div>
+                    <div class="lg:px-[26px] lg:pt-[18px] pb-4">
+                        <p class="mb-2.5 text-[#606060]">Stuffed Zucchini Recipes</p>
+                        <p class="mb-2 lg:mb-5 lg:text-xl font-bold">Chef John's Italian Marinated Grilled </p>
+                        <div class="flex justify-between items-center   ">
+                            <div class="flex gap-x-1 items-center">
+                                <span class="pr-2.5 text-xl font-bold">4.5</span>
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 2.png" alt="">
+                                <img src="Star 5.png" alt="">
+                            </div>
+                            <button class="flex rounded-full  p-2.5 border bg-[#FF7A26] border-[#FF7A26]">
+                                <img src="Vector (1).png" alt="">
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <img src=" image 3.png" class="mx-auto mb-3 lg:mb-[50px]" alt="">
+        </div>
+    </section>`
+    <!-- Footer -->
+    <footer class="mb-5  lg:mb-11">
+        <div class=" container overflow-hidden max-xl:px-2 max-lg:py-2 rounded-[20px] mx-auto bg-[url(bg.png)] bg-cover lg:p-10">
+            <div class="grid grid-cols-12 ">
+                <div class="col-span-12 lg:col-span-5 max-md:mb-5 md:mb-10">
+                    <img src="Group 1321317100.svg" class="pb-5" alt="">
+                    <p class=" lg:leading-6 text-white pb-5 lg:pb-[140px]">Join Dishsaga now and embark on a culinary
+                        journey to
+                        <br class="max-lg:hidden"> explore, create, and savor amazing recipes!
+                    </p>
+                    <p class="lg:leading-6 text-white">Copyright © 2024 TeamX. All rights reserved.</p>
+                </div>
+                <div class="lg:ml-auto lg:col-span-7 col-span-12">
+                    <div class="flex max-md:flex-col md:justify-between lg:gap-x-20 pb-16">
+                        <ul class="mb-5">
+                            <li class="font-bold lg:text-xl text-[#F7AF31] lg:leading-8 pb-3 lg:pb-6">
+                                <h2>Company</h2>
+                            </li>
+                            <li class="pb-4 text-[#C5C9D2]">Home</li>
+                            <li class="pb-4 text-[#C5C9D2]">About Us</li>
+                            <li class="pb-4 text-[#C5C9D2]">logs</li>
+                            <li class=" text-[#C5C9D2]">Recipes Owner</li>
+                        </ul>
+                        <ul class="mb-5">
+                            <li class="font-bold lg:text-xl text-[#F7AF31] lg:leading-8 pb-3 lg:pb-6">
+                                <h2>Support</h2>
+                            </li>
+                            <li class="pb-4 text-[#C5C9D2]">FAQ</li>
+                            <li class="pb-4 text-[#C5C9D2]">Membership</li>
+                            <li class="pb-4 text-[#C5C9D2]">User Policy</li>
+                            <li class=" text-[#C5C9D2]">Contact Us</li>
+                        </ul>
+                        <ul>
+                            <li class="font-bold lg:text-xl text-[#F7AF31] lg:leading-8 pb-3 lg:pb-6">
+                                <h2>Contact</h2>
+                            </li>
+                            <li class="pb-4 text-[#C5C9D2]">Phone Number</li>
+                            <li class="pb-4 text-[#C5C9D2]">Email Address</li>
+                            <li class="pb-4 text-[#C5C9D2]">Social Media</li>
+                            <li class=" text-[#C5C9D2]">Company Location</li>
+                        </ul>
+                    </div>
+                    <div class="flex gap-x-5 items-center justify-between">
+                        <input type="text" placeholder="Enter your email address ..."
+                            class="text-[#FFFEFD] border-b border-b-[#FFFEFD] max-lg:text-sm max-lg:ml-2 lg:w-full outline-0">
+
+                        <button class="bg-[#FF7A26] p-2 lg:px-6 py-2 rounded-[100px] cursor-pointer">
+                            <p class="text-[#FFFEFD] ">Subscribe</p>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </footer>
+<div class="w-screen absolute h-screen modal top-0 -left-full flex justify-center items-center" id="modal">
+    <div class="transition overflow-hidden p-20 w-[500px] h-[300px] bg-gray-800 text-white" >
+        <h2 class="text-2xl">Here Are The MouthWatering Recipies Waiting For You </h2>
+        <button class=" cursor-pointer mt-5 bg-red-400 text-white p-4 rounded-[100px] " id ="CloseButton" onclick="closeModal()">
+            Close button
+        </button>
+    </div>
+</div>
+    
+
+<script src="dishSaga.js"></script>
+
+</body>
+
+</html>

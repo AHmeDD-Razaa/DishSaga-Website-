@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.openNav.on {
+    left: 0;
+}
+
+.modal.active{
+    left:0;
+}
